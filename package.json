@@ -1,0 +1,18 @@
+{
+  "name": "manual-http-adrian-garcia",
+  "version": "1.0.0",
+  "description": "Ejercicio CRUD HTTP manual con cURL y herramientas visuales",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "server:up": "json-server --watch src/db/db.json --port 4000",
+    "crud:curl": "node src/crud-curl.js",
+    "validate": "bash scripts/validate.sh"
+  },
+  "author": "Adrián García",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "json-server": "^0.17.0"
+  }
+}
